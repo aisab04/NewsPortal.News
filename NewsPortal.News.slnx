@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NewsPortal.News.Api/NewsPortal.News.Api.csproj" />
+    <Project Path="src/NewsPortal.News.Application/NewsPortal.News.Application.csproj" />
+    <Project Path="src/NewsPortal.News.Domain/NewsPortal.News.Domain.csproj" />
+    <Project Path="src/NewsPortal.News.Infrastructure/NewsPortal.News.Infrastructure.csproj" />
+  </Folder>
+</Solution>
